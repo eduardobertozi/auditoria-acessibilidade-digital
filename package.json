@@ -1,0 +1,21 @@
+{
+  "name": "wcag-public-audit",
+  "version": "1.0.0",
+  "description": "Pipeline automatizado de auditoria de acessibilidade digital (WCAG 2.1/2.2 e eMAG) e performance em portais públicos brasileiros.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit:run": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

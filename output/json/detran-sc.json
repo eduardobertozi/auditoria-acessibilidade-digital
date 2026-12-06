@@ -1,0 +1,271 @@
+{
+  "slug": "detran-sc",
+  "name": "DETRAN Santa Catarina",
+  "sphere": "Estadual",
+  "requestedUrl": "https://www.detran.sc.gov.br",
+  "finalUrl": "https://www.detran.sc.gov.br/",
+  "httpStatus": 200,
+  "status": "success",
+  "auditedAt": "2026-12-06T18:17:33.171Z",
+  "axeTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "performance": {
+    "domContentLoadedMs": 1123,
+    "loadMs": 1740,
+    "requestCount": 135,
+    "transferSizeBytes": 12499800
+  },
+  "violationsByRule": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 2,
+    "minor": 2,
+    "total": 8
+  },
+  "violationsByNode": {
+    "critical": 2,
+    "serious": 49,
+    "moderate": 22,
+    "minor": 4,
+    "total": 77
+  },
+  "passesCount": 45,
+  "incompleteCount": 2,
+  "violations": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".elementor-element-3689045 > .elementor-widget-container > .hfe-nav-menu__toggle.hfe-flyout-trigger.elementor-clickable"
+          ],
+          "html": "<div class=\"hfe-nav-menu__toggle elementor-clickable hfe-flyout-trigger\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\">\n\t\t\t\t\t<div class=\"hfe-nav-menu-icon\">\n\t\t\t\t\t\t<i aria-hidden=\"true\" tabindex=\"0\" class=\"icon icon-menu-button-of-three-horizontal-lines\"></i> \n\t\t\t\t\t</div>\n\t\t\t\t</div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodesCount": 2,
+      "examples": [
+        {
+          "target": [
+            ".owl-prev"
+          ],
+          "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"><span aria-label=\"Previous\">‹</span></button>"
+        },
+        {
+          "target": [
+            ".owl-next"
+          ],
+          "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"><span aria-label=\"Next\">›</span></button>"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".active.owl-item > .sina-slider-content.sina-bg-cover > .elementor-repeater-item-99f678d.sina-banner-container > .sina-banner-title[data-animation=\"animated fadeInLeft\"]"
+          ],
+          "html": "<h3 class=\"sina-banner-title\" data-animation=\"animated fadeInLeft\">Não caia em golpes!</h3>"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".sgpb-background-image-165874"
+          ],
+          "html": "<img class=\"sgpb-background-image-165874\" src=\"https://www.detran.sc.gov.br/wp-content/uploads/2026/11/imagem-do-chatgpt-30-de-nov.-de-2026-14_06_42.png\" style=\"position: fixed; bottom: -1e+13px;\">"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodesCount": 45,
+      "examples": [
+        {
+          "target": [
+            ".elementor-element-41fa95b > .elementor-widget-container > a[href$=\"sc.gov.br/\"][role=\"link\"]"
+          ],
+          "html": "<a href=\"http://sc.gov.br/\" role=\"link\">\n\t\t\t\t\t\t\t<img width=\"300\" height=\"74\" src=\"https://www.detran.sc.gov.br/wp-content/uploads/2022/08/logo-sc.png\" class=\"attachment-large size-large\" alt=\"\" loading=\"lazy\">\t\t\t\t\t\t\t\t</a>"
+        },
+        {
+          "target": [
+            ".elementor-inline-item.elementor-icon-list-item:nth-child(7) > a[role=\"link\"]"
+          ],
+          "html": "<a href=\"http://www.facebook.com/governosc\" role=\"link\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fab fa-facebook-f\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"></span>\n\t\t\t\t\t\t\t\t\t\t\t</a>"
+        }
+      ]
+    },
+    {
+      "id": "presentation-role-conflict",
+      "impact": "minor",
+      "description": "Ensure elements marked as presentational do not have global ARIA or tabindex so that all screen readers ignore them",
+      "help": "Elements marked as presentational should be consistently ignored",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice",
+        "ACT"
+      ],
+      "nodesCount": 2,
+      "examples": [
+        {
+          "target": [
+            ".owl-prev"
+          ],
+          "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"><span aria-label=\"Previous\">‹</span></button>"
+        },
+        {
+          "target": [
+            ".owl-next"
+          ],
+          "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"><span aria-label=\"Next\">›</span></button>"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodesCount": 21,
+      "examples": [
+        {
+          "target": [
+            ".active.owl-item"
+          ],
+          "html": "<div class=\"owl-item active\" style=\"width: 1366px;\">"
+        },
+        {
+          "target": [
+            ".elementor-element-715721e"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-715721e elementor-widget__width-inherit elementor-hidden-mobile_extra elementor-hidden-mobile elementor-widget elementor-widget-heading\" data-id=\"715721e\" data-element_type=\"widget\" data-widget_type=\"heading.default\">"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "description": "Ensure touch targets have sufficient size and space",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258",
+        "EN-301-549v4",
+        "EN-9.2.5.8"
+      ],
+      "nodesCount": 4,
+      "examples": [
+        {
+          "target": [
+            ".elementor-element-81dd863 > .elementor-widget-container > .elementor-icon-list-items > .elementor-icon-list-item:nth-child(3) > a[href$=\"doe.sea.sc.gov.br/\"][role=\"link\"]"
+          ],
+          "html": "<a href=\"http://doe.sea.sc.gov.br/\" role=\"link\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Diário Oficial</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>"
+        },
+        {
+          "target": [
+            ".elementor-element-81dd863 > .elementor-widget-container > .elementor-icon-list-items > .elementor-icon-list-item:nth-child(6) > a[href$=\"estado.sc.gov.br\"][role=\"link\"]"
+          ],
+          "html": "<a href=\"http://estado.sc.gov.br\" role=\"link\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Conheça SC</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>"
+        }
+      ]
+    }
+  ],
+  "screenshots": {
+    "desktop": "output/screenshots/detran-sc-desktop.png",
+    "mobile": "output/screenshots/detran-sc-mobile.png"
+  },
+  "jsonPath": "output/json/detran-sc.json"
+}

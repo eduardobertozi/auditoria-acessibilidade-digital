@@ -1,0 +1,42 @@
+{
+  "slug": "portal-transparencia-federal",
+  "name": "Portal da Transparência - Governo Federal",
+  "sphere": "Federal",
+  "requestedUrl": "https://portaldatransparencia.gov.br",
+  "finalUrl": null,
+  "httpStatus": null,
+  "status": "error",
+  "errorMessage": "Bloqueio anti-bot / verificação humana detectada (HTTP 202) em https://portaldatransparencia.gov.br/",
+  "auditedAt": "2026-12-06T18:17:10.682Z",
+  "axeTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "performance": null,
+  "violationsByRule": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "total": 0
+  },
+  "violationsByNode": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "total": 0
+  },
+  "passesCount": 0,
+  "incompleteCount": 0,
+  "violations": [],
+  "screenshots": {
+    "desktop": null,
+    "mobile": null
+  },
+  "jsonPath": "output/json/portal-transparencia-federal.json"
+}

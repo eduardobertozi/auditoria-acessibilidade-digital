@@ -1,0 +1,373 @@
+{
+  "slug": "dados-abertos-federal",
+  "name": "Portal de Dados Abertos",
+  "sphere": "Federal",
+  "requestedUrl": "https://dados.gov.br",
+  "finalUrl": "https://dados.gov.br/home",
+  "httpStatus": 200,
+  "status": "success",
+  "auditedAt": "2026-12-06T18:17:48.133Z",
+  "axeTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "performance": {
+    "domContentLoadedMs": 989,
+    "loadMs": 3581,
+    "requestCount": 352,
+    "transferSizeBytes": 52693733
+  },
+  "violationsByRule": {
+    "critical": 1,
+    "serious": 5,
+    "moderate": 5,
+    "minor": 1,
+    "total": 12
+  },
+  "violationsByNode": {
+    "critical": 3,
+    "serious": 68,
+    "moderate": 41,
+    "minor": 62,
+    "total": 174
+  },
+  "passesCount": 39,
+  "incompleteCount": 2,
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodesCount": 62,
+      "examples": [
+        {
+          "target": [
+            ".bg-light > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol > .active[aria-label=\"Goto slide 1\"][aria-current=\"true\"]"
+          ],
+          "html": "<li role=\"button\" id=\"carousel-1___BV_indicator_1_\" tabindex=\"0\" aria-current=\"true\" aria-label=\"Goto slide 1\" aria-controls=\"carousel-1___BV_inner_\" class=\"active\"></li>"
+        },
+        {
+          "target": [
+            ".bg-light > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol > li[aria-label=\"Goto slide 2\"]"
+          ],
+          "html": "<li role=\"button\" id=\"carousel-1___BV_indicator_2_\" tabindex=\"0\" aria-current=\"false\" aria-label=\"Goto slide 2\" aria-controls=\"carousel-1___BV_inner_\" class=\"\"></li>"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodesCount": 2,
+      "examples": [
+        {
+          "target": [
+            ".nav-pills[data-v-293ed038=\"\"] > .bg-yellow.px-4.btn"
+          ],
+          "html": "<button data-v-293ed038=\"\" class=\"btn py-2 px-4 bg-yellow\"> Em alta <!----></button>"
+        },
+        {
+          "target": [
+            ".datasets-home.py-5:nth-child(5) > .py-5.container-lg > .blog-section.px-0 > .nav-pills > .bg-yellow.px-4.btn"
+          ],
+          "html": "<button class=\"btn py-2 px-4 bg-yellow\"> Em alta </button>"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "#__BVID__30 > .row > .col:nth-child(1) > div > .card.hoverable-card.clickable > .z-100.hoverable-card-image.card-body > .justify-content-center.align-items-center.ratio > .justify-content-end.reuse-card-image-text-content.flex-column > .px-3.pt-3 > .text-capitalize"
+          ],
+          "html": "<h5 data-v-05e85ca4=\"\" class=\"text-blue text-capitalize\"> Sintegrapi </h5>"
+        }
+      ]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": "serious",
+      "description": "Ensure every HTML document has a lang attribute",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html class=\" bgpositionshorthand...\">"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodesCount": 3,
+      "examples": [
+        {
+          "target": [
+            "#__BVID__30 > .row > .col:nth-child(1) > div > .card.hoverable-card.clickable > .z-100.hoverable-card-image.card-body > .justify-content-center.align-items-center.ratio > .theme-card-image[width=\"50\"]"
+          ],
+          "html": "<img data-v-05e85ca4=\"\" src=\"https://dados.gov.br/api/publico/s3/643922e8-300d-410e-98de-040329a7fa7a.png\" width=\"50\" id=\"org-img\" class=\"theme-card-image\">"
+        },
+        {
+          "target": [
+            "#__BVID__30 > .row > .col:nth-child(2) > div > .card.hoverable-card.clickable > .z-100.hoverable-card-image.card-body > .justify-content-center.align-items-center.ratio > .theme-card-image[width=\"50\"]"
+          ],
+          "html": "<img data-v-05e85ca4=\"\" src=\"https://dados.gov.br/api/publico/s3/e371972d-9cae-4416-bd36-835d24d2a4da.png\" width=\"50\" id=\"org-img\" class=\"theme-card-image\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html class=\" bgpositionshorthand...\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".bg-light > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"]"
+          ],
+          "html": "<div role=\"region\" id=\"carousel-1\" aria-busy=\"false\" class=\"carousel slide\">"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodesCount": 2,
+      "examples": [
+        {
+          "target": [
+            ".bg-light > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol"
+          ],
+          "html": "<ol id=\"carousel-1___BV_indicators_\" aria-hidden=\"false\" aria-label=\"Select a slide to display\" aria-owns=\"carousel-1___BV_inner_\" class=\"carousel-indicators\">"
+        },
+        {
+          "target": [
+            ".datasets-home.py-5:nth-child(5) > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol"
+          ],
+          "html": "<ol id=\"carousel-1___BV_indicators_\" aria-hidden=\"false\" aria-label=\"Select a slide to display\" aria-owns=\"carousel-1___BV_inner_\" class=\"carousel-indicators\">"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodesCount": 3,
+      "examples": [
+        {
+          "target": [
+            ".flex-wrap > .null.px-4.btn"
+          ],
+          "html": "<button class=\"btn py-2 px-4 null\"><a href=\"/dados/conteudos\" class=\"\"><span class=\"d-flex align-items-end gap-2\"> Ver todas <img alt=\"Arrow icon\" src=\"/static/img/arrow_right.c4de1dfa.svg\" class=\"pl-2 mb-1\"></span></a></button>"
+        },
+        {
+          "target": [
+            ".null.px-4.btn:nth-child(4)"
+          ],
+          "html": "<button data-v-293ed038=\"\" class=\"btn py-2 px-4 null\">"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html class=\" bgpositionshorthand...\">"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodesCount": 37,
+      "examples": [
+        {
+          "target": [
+            ".text-light.mb-0"
+          ],
+          "html": "<h2 class=\"text-light mb-0\">Bem-vindo ao Portal<br> Brasileiro de Dados Abertos e Catálogo Nacional de Dados!</h2>"
+        },
+        {
+          "target": [
+            ".text-light:nth-child(2)"
+          ],
+          "html": "<p class=\"text-light\">Encontre dados publicados pelo governo federal e por governos locais para realizar pesquisas, desenvolver aplicativos e criar novos serviços.</p>"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "description": "Ensure touch targets have sufficient size and space",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258",
+        "EN-301-549v4",
+        "EN-9.2.5.8"
+      ],
+      "nodesCount": 60,
+      "examples": [
+        {
+          "target": [
+            ".datasets-home.py-5:nth-child(5) > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol > .active[aria-label=\"Goto slide 1\"][aria-current=\"true\"]"
+          ],
+          "html": "<li role=\"button\" id=\"carousel-1___BV_indicator_1_\" tabindex=\"0\" aria-current=\"true\" aria-label=\"Goto slide 1\" aria-controls=\"carousel-1___BV_inner_\" class=\"active\"></li>"
+        },
+        {
+          "target": [
+            ".datasets-home.py-5:nth-child(5) > .py-5.container-lg > div:nth-child(2) > div > .carousel.slide[role=\"region\"] > ol > li[aria-label=\"Goto slide 2\"]"
+          ],
+          "html": "<li role=\"button\" id=\"carousel-1___BV_indicator_2_\" tabindex=\"0\" aria-current=\"false\" aria-label=\"Goto slide 2\" aria-controls=\"carousel-1___BV_inner_\" class=\"\"></li>"
+        }
+      ]
+    }
+  ],
+  "screenshots": {
+    "desktop": "output/screenshots/dados-abertos-federal-desktop.png",
+    "mobile": "output/screenshots/dados-abertos-federal-mobile.png"
+  },
+  "jsonPath": "output/json/dados-abertos-federal.json"
+}

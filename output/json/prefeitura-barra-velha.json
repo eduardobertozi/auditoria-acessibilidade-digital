@@ -1,0 +1,546 @@
+{
+  "slug": "prefeitura-barra-velha",
+  "name": "Prefeitura de Barra Velha - SC",
+  "sphere": "Municipal",
+  "requestedUrl": "https://barravelha.atende.net",
+  "finalUrl": "https://barravelha.atende.net/cidadao",
+  "httpStatus": 200,
+  "status": "success",
+  "auditedAt": "2026-12-06T18:16:57.960Z",
+  "axeTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "performance": {
+    "domContentLoadedMs": 2210,
+    "loadMs": 8352,
+    "requestCount": 113,
+    "transferSizeBytes": 11144732
+  },
+  "violationsByRule": {
+    "critical": 3,
+    "serious": 8,
+    "moderate": 6,
+    "minor": 1,
+    "total": 18
+  },
+  "violationsByNode": {
+    "critical": 4,
+    "serious": 42,
+    "moderate": 40,
+    "minor": 3,
+    "total": 89
+  },
+  "passesCount": 48,
+  "incompleteCount": 1,
+  "violations": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "iframe[width=\"177\"]",
+            ".ytmVideoInfoVideoTitle"
+          ],
+          "html": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=orzNh2KcVHI\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">VIDEO INSTITUCIONAL DE TURISMO - BARRA VELHA 2021</span></a>"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "iframe[width=\"177\"]",
+            "#movie_player"
+          ],
+          "html": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/05692067/player_embed_es6.vflset/pt_BR/base.js\" aria-label=\"Player de vídeo do YouTube\">"
+        }
+      ]
+    },
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodesCount": 2,
+      "examples": [
+        {
+          "target": [
+            ".procurar > button"
+          ],
+          "html": "<button><span class=\"fa fas fa-search\"></span></button>"
+        },
+        {
+          "target": [
+            "iframe[width=\"177\"]",
+            ".ytmVideoInfoChannelAvatar"
+          ],
+          "html": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill\" alt=\"thumbnail-image\" style=\"background-color: transparent;\"></button>"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodesCount": 12,
+      "examples": [
+        {
+          "target": [
+            ".active.owl-item:nth-child(1) > .pai_li.cor_borda_1 > .menu-opt-p[title=\"Item: Município\"][tipo=\"1\"] > .menu-item"
+          ],
+          "html": "<div class=\"menu-item\">Município</div>"
+        },
+        {
+          "target": [
+            ".active.owl-item:nth-child(2) > .pai_li.cor_borda_1 > .menu-opt-p[title=\"Item: Governo\"][tipo=\"1\"] > .menu-item"
+          ],
+          "html": "<div class=\"menu-item\">Governo</div>"
+        }
+      ]
+    },
+    {
+      "id": "frame-title",
+      "impact": "serious",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "help": "Frames must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.i",
+        "TTv5",
+        "TT12.d",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-2.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "iframe[width=\"177\"]"
+          ],
+          "html": "<iframe width=\"177\" height=\"122\" src=\"https://www.youtube.com/embed/orzNh2KcVHI/?autoplay=0\" style=\"max-width: 100%;\" frameborder=\"0\" webkitallfullscreen=\"\" mozallowfullscreen=\"\" allowfullscreen=\"\"></iframe>"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".title_politica_cookies"
+          ],
+          "html": "<h5 class=\"title_politica_cookies\">Política de Cookies</h5>"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "nodesCount": 3,
+      "examples": [
+        {
+          "target": [
+            ".cloned.owl-item:nth-child(1) > .opt.item > a[target=\"_blank\"] > .icone > img[alt=\"SEPLAN\"]"
+          ],
+          "html": "<img alt=\"SEPLAN\" src=\"https://barravelha.atende.net/static/portal/img/2026/12/05/img_D629E09B0C3685BAF4101EA3D35810A780E3AE8A_100x100.png\">"
+        },
+        {
+          "target": [
+            ".active.owl-item:nth-child(18) > .opt.item > a[target=\"_blank\"] > .icone > img[alt=\"SEPLAN\"]"
+          ],
+          "html": "<img alt=\"SEPLAN\" src=\"https://barravelha.atende.net/static/portal/img/2026/12/05/img_D629E09B0C3685BAF4101EA3D35810A780E3AE8A_100x100.png\">"
+        }
+      ]
+    },
+    {
+      "id": "input-button-name",
+      "impact": "critical",
+      "description": "Ensure input buttons have discernible text",
+      "help": "Input buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".botao_acao"
+          ],
+          "html": "<input class=\"botao_acao\" type=\"button\" receivefocus=\"false\" aria-description=\"\" style=\"\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-banner",
+      "impact": "moderate",
+      "description": "Ensure the document has at most one banner landmark",
+      "help": "Document should not have more than one banner landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "header"
+          ],
+          "html": "<header class=\"container-fluid topo\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": "moderate",
+      "description": "Ensure the document has at most one contentinfo landmark",
+      "help": "Document should not have more than one contentinfo landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".horario-rodape"
+          ],
+          "html": "<footer class=\"container-full horario-rodape\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodesCount": 3,
+      "examples": [
+        {
+          "target": [
+            ".bloco-menu-mobile"
+          ],
+          "html": "<nav class=\"bloco-menu-mobile\">"
+        },
+        {
+          "target": [
+            "header"
+          ],
+          "html": "<header class=\"container-fluid topo\">"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodesCount": 16,
+      "examples": [
+        {
+          "target": [
+            "a[href$=\"vlibras.gov.br/\"]"
+          ],
+          "html": "<a href=\"http://www.vlibras.gov.br/\" target=\"_blank\"><span class=\"fa fas fa-signing\"></span></a>"
+        },
+        {
+          "target": [
+            ".acesso-informacao"
+          ],
+          "html": "<a href=\"/cidadao/acesso-informacao\" class=\"acesso-informacao mini\"><span class=\"texto\"><!--<span class=\"opcoes\"></span>-->Aqui você tem acesso direto a uma série de informações de interesse público.</span></a>"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".menu_superior_carousel_container > ul"
+          ],
+          "html": "<ul class=\"\" style=\"overflow-x: clip;\">"
+        }
+      ]
+    },
+    {
+      "id": "listitem",
+      "impact": "serious",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodesCount": 9,
+      "examples": [
+        {
+          "target": [
+            ".active.owl-item:nth-child(1) > .pai_li.cor_borda_1"
+          ],
+          "html": "<li class=\"cor_borda_1 pai_li\">"
+        },
+        {
+          "target": [
+            ".active.owl-item:nth-child(2) > .pai_li.cor_borda_1"
+          ],
+          "html": "<li class=\"cor_borda_1 pai_li\">"
+        }
+      ]
+    },
+    {
+      "id": "meta-viewport",
+      "impact": "moderate",
+      "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+      "help": "Zooming and scaling must not be disabled",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag2aa",
+        "wcag144",
+        "EN-301-549",
+        "EN-9.1.4.4",
+        "ACT",
+        "RGAAv4",
+        "RGAA-10.4.2"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            "meta[name=\"viewport\"]"
+          ],
+          "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0\">"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".ipm-icone"
+          ],
+          "html": "<span class=\"estrutura_botao_acao __estrutura_componente_base botao-acao-base ipm-icone ipm-icone-fa div_botao_acao padrao-sistema disabled_user_select botao_acao_font_awesome estrutura-campo-botao-acao fas fa-eye\" name=\"botao_senha\" role=\"img\" aria-description=\"\" style=\"cursor: pointer;\">"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodesCount": 33,
+      "examples": [
+        {
+          "target": [
+            ".owl-menu-rotativo > .owl-stage-outer"
+          ],
+          "html": "<div class=\"owl-stage-outer\">"
+        },
+        {
+          "target": [
+            ".lista"
+          ],
+          "html": "<div class=\"lista\">"
+        }
+      ]
+    },
+    {
+      "id": "role-img-alt",
+      "impact": "serious",
+      "description": "Ensure [role=\"img\"] and [role=\"image\"] elements have alternative text",
+      "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodesCount": 1,
+      "examples": [
+        {
+          "target": [
+            ".ipm-icone"
+          ],
+          "html": "<span class=\"estrutura_botao_acao __estrutura_componente_base botao-acao-base ipm-icone ipm-icone-fa div_botao_acao padrao-sistema disabled_user_select botao_acao_font_awesome estrutura-campo-botao-acao fas fa-eye\" name=\"botao_senha\" role=\"img\" aria-description=\"\" style=\"cursor: pointer;\">"
+        }
+      ]
+    }
+  ],
+  "screenshots": {
+    "desktop": "output/screenshots/prefeitura-barra-velha-desktop.png",
+    "mobile": "output/screenshots/prefeitura-barra-velha-mobile.png"
+  },
+  "jsonPath": "output/json/prefeitura-barra-velha.json"
+}
